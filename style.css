@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f7fb;
+  color: #1f2a37;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: #0b3d91;
+}
+
+a {
+  color: #0b3d91;
+}
+
+iframe {
+  border: 1px solid #c5d0e0;
+  border-radius: 6px;
+}
+
+.my-work {
+  margin-top: 20px;
+}
+
+.work-card {
+  background-color: #ffffff;
+  border: 1px solid #c5d0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+<img src="graph1-ratings-histogram.png" alt="graph1-ratings-histogram.png">
+<img src="graph2-ratings-over-time.png" alt="graph2-ratings-over-time.png">
+<img src="graph3-character-mentions.png" alt="graph3-character-mentions.png">
